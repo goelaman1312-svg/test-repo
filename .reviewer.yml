@@ -1,0 +1,4 @@
+ignore:
+  - "*.md"
+extra_rules: |
+  Also report every use of print().
